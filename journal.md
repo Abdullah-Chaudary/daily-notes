@@ -708,3 +708,4 @@
 - 2026-11-30 12:32 - docs: add daily learning notes
 - 2026-11-30 12:53 - notes: compare two library approaches
 - 2026-11-30 13:28 - perf: avoid full array scans
+- 2026-11-30 14:39 - perf: reduce payload size
