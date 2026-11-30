@@ -703,3 +703,4 @@
 - 2026-11-27 12:08 - wip: partial implementation of filter
 - 2026-11-30 08:45 - docs: rewrite getting-started guide
 - 2026-11-30 09:41 - refactor: split large function into parts
+- 2026-11-30 10:51 - notes: capture debugging checklist
