@@ -714,3 +714,4 @@
 - 2026-12-02 02:02 - perf: optimize hot loop
 - 2026-12-02 02:40 - feat: add graceful shutdown
 - 2026-12-02 03:06 - chore: add .gitignore entries
+- 2026-12-02 04:00 - fix: clamp values to valid bounds
