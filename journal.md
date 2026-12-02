@@ -720,3 +720,4 @@
 - 2026-12-02 06:01 - docs: annotate key design decisions
 - 2026-12-02 06:42 - docs: improve glossary section
 - 2026-12-02 07:08 - refactor: rename module for clarity
+- 2026-12-02 07:40 - notes: brainstorm feature ideas
