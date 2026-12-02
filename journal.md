@@ -717,3 +717,4 @@
 - 2026-12-02 04:00 - fix: clamp values to valid bounds
 - 2026-12-02 05:02 - style: consistent error message case
 - 2026-12-02 05:30 - notes: draft interview cheat sheet
+- 2026-12-02 06:01 - docs: annotate key design decisions
