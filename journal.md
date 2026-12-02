@@ -711,3 +711,4 @@
 - 2026-11-30 14:39 - perf: reduce payload size
 - 2026-11-30 15:20 - refactor: use config factory pattern
 - 2026-11-30 16:01 - docs: reorganize topic index
+- 2026-12-02 02:02 - perf: optimize hot loop
