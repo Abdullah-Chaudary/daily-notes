@@ -727,3 +727,4 @@
 - 2026-12-03 08:54 - feat: add template rendering
 - 2026-12-03 09:22 - docs: clarify installation steps
 - 2026-12-03 09:44 - fix: escape special chars in output
+- 2026-12-03 11:02 - style: shorten verbose conditionals
