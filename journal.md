@@ -723,3 +723,4 @@
 - 2026-12-02 07:40 - notes: brainstorm feature ideas
 - 2026-12-03 07:23 - perf: avoid full array scans
 - 2026-12-03 08:07 - test: ensure idempotent runs
+- 2026-12-03 08:34 - refactor: centralize timestamp logic
