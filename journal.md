@@ -734,3 +734,4 @@
 - 2026-12-04 11:22 - feat: introduce caching layer
 - 2026-12-04 11:59 - notes: capture meeting takeaways
 - 2026-12-04 13:11 - notes: list gotchas encountered
+- 2026-12-04 14:28 - chore: bump base image tag
