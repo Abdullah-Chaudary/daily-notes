@@ -735,3 +735,4 @@
 - 2026-12-04 11:59 - notes: capture meeting takeaways
 - 2026-12-04 13:11 - notes: list gotchas encountered
 - 2026-12-04 14:28 - chore: bump base image tag
+- 2026-12-04 15:22 - style: fix inconsistent quotes
