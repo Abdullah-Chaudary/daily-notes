@@ -732,3 +732,4 @@
 - 2026-12-04 10:09 - fix: avoid stale cache reads
 - 2026-12-04 10:42 - notes: draft interview cheat sheet
 - 2026-12-04 11:22 - feat: introduce caching layer
+- 2026-12-04 11:59 - notes: capture meeting takeaways
