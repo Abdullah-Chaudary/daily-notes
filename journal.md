@@ -733,3 +733,4 @@
 - 2026-12-04 10:42 - notes: draft interview cheat sheet
 - 2026-12-04 11:22 - feat: introduce caching layer
 - 2026-12-04 11:59 - notes: capture meeting takeaways
+- 2026-12-04 13:11 - notes: list gotchas encountered
