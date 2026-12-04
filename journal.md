@@ -731,3 +731,4 @@
 - 2026-12-03 12:22 - chore: trim oversized diffs
 - 2026-12-04 10:09 - fix: avoid stale cache reads
 - 2026-12-04 10:42 - notes: draft interview cheat sheet
+- 2026-12-04 11:22 - feat: introduce caching layer
