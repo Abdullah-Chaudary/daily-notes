@@ -729,3 +729,4 @@
 - 2026-12-03 09:44 - fix: escape special chars in output
 - 2026-12-03 11:02 - style: shorten verbose conditionals
 - 2026-12-03 12:22 - chore: trim oversized diffs
+- 2026-12-04 10:09 - fix: avoid stale cache reads
