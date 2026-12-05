@@ -737,3 +737,4 @@
 - 2026-12-04 14:28 - chore: bump base image tag
 - 2026-12-04 15:22 - style: fix inconsistent quotes
 - 2026-12-05 11:26 - test: add regression test for #123
+- 2026-12-05 12:38 - refactor: split large function into parts
