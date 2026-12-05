@@ -736,3 +736,4 @@
 - 2026-12-04 13:11 - notes: list gotchas encountered
 - 2026-12-04 14:28 - chore: bump base image tag
 - 2026-12-04 15:22 - style: fix inconsistent quotes
+- 2026-12-05 11:26 - test: add regression test for #123
