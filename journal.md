@@ -744,3 +744,4 @@
 - 2026-12-05 16:15 - chore: pin reproducible builds
 - 2026-12-05 17:02 - security: restrict CORS origins
 - 2026-12-05 17:41 - fix: resolve null pointer on empty input
+- 2026-12-05 18:12 - chore: update local dev scripts
