@@ -740,3 +740,4 @@
 - 2026-12-05 12:38 - refactor: split large function into parts
 - 2026-12-05 13:49 - docs: add troubleshooting section
 - 2026-12-05 14:15 - docs: rewrite getting-started guide
+- 2026-12-05 15:20 - refactor: streamline initialization flow
