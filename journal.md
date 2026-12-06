@@ -747,3 +747,4 @@
 - 2026-12-05 18:12 - chore: update local dev scripts
 - 2026-12-05 18:32 - docs: clarify installation steps
 - 2026-12-06 13:51 - style: simplify ternaries
+- 2026-12-06 14:29 - refactor: unify error handling paths
