@@ -746,3 +746,4 @@
 - 2026-12-05 17:41 - fix: resolve null pointer on empty input
 - 2026-12-05 18:12 - chore: update local dev scripts
 - 2026-12-05 18:32 - docs: clarify installation steps
+- 2026-12-06 13:51 - style: simplify ternaries
