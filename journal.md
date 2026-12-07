@@ -758,3 +758,4 @@
 - 2026-12-07 19:08 - chore: remove stale TODOs
 - 2026-12-07 20:05 - notes: list gotchas encountered
 - 2026-12-07 20:31 - feat: implement rate limiter
+- 2026-12-07 21:04 - chore: bump base image tag
