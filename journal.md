@@ -755,3 +755,4 @@
 - 2026-12-07 15:29 - docs: clean up outdated examples
 - 2026-12-07 16:49 - test: cover rollback path
 - 2026-12-07 18:05 - style: convert tabs to spaces
+- 2026-12-07 19:08 - chore: remove stale TODOs
