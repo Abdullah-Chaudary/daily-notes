@@ -754,3 +754,4 @@
 - 2026-12-07 14:21 - wip: commit checkpoint before revert
 - 2026-12-07 15:29 - docs: clean up outdated examples
 - 2026-12-07 16:49 - test: cover rollback path
+- 2026-12-07 18:05 - style: convert tabs to spaces
