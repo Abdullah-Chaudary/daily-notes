@@ -756,3 +756,4 @@
 - 2026-12-07 16:49 - test: cover rollback path
 - 2026-12-07 18:05 - style: convert tabs to spaces
 - 2026-12-07 19:08 - chore: remove stale TODOs
+- 2026-12-07 20:05 - notes: list gotchas encountered
