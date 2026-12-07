@@ -752,3 +752,4 @@
 - 2026-12-06 16:15 - notes: document API endpoint table
 - 2026-12-07 13:50 - notes: document API endpoint table
 - 2026-12-07 14:21 - wip: commit checkpoint before revert
+- 2026-12-07 15:29 - docs: clean up outdated examples
