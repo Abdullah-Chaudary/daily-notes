@@ -759,3 +759,4 @@
 - 2026-12-07 20:05 - notes: list gotchas encountered
 - 2026-12-07 20:31 - feat: implement rate limiter
 - 2026-12-07 21:04 - chore: bump base image tag
+- 2026-12-08 11:17 - chore: upgrade dev toolchain
