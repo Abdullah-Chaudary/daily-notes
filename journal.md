@@ -761,3 +761,4 @@
 - 2026-12-07 21:04 - chore: bump base image tag
 - 2026-12-08 11:17 - chore: upgrade dev toolchain
 - 2026-12-08 11:43 - notes: record reading list update
+- 2026-12-08 12:04 - style: wrap long signatures
