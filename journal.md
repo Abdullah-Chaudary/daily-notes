@@ -762,3 +762,4 @@
 - 2026-12-08 11:17 - chore: upgrade dev toolchain
 - 2026-12-08 11:43 - notes: record reading list update
 - 2026-12-08 12:04 - style: wrap long signatures
+- 2026-12-08 13:19 - notes: sketch system design diagram
