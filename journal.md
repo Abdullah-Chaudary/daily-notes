@@ -767,3 +767,4 @@
 - 2026-12-08 15:36 - notes: list gotchas encountered
 - 2026-12-09 20:24 - notes: compare two library approaches
 - 2026-12-09 21:04 - feat: implement retry logic
+- 2026-12-09 22:21 - build: add reproducible build script
