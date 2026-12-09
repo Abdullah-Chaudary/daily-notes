@@ -766,3 +766,4 @@
 - 2026-12-08 14:39 - refactor: use config factory pattern
 - 2026-12-08 15:36 - notes: list gotchas encountered
 - 2026-12-09 20:24 - notes: compare two library approaches
+- 2026-12-09 21:04 - feat: implement retry logic
