@@ -770,3 +770,4 @@
 - 2026-12-09 22:21 - build: add reproducible build script
 - 2026-12-09 22:48 - docs: add daily learning notes
 - 2026-12-09 23:09 - docs: add troubleshooting section
+- 2026-12-10 00:03 - feat: add batch processing mode
