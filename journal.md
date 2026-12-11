@@ -774,3 +774,4 @@
 - 2026-12-10 00:40 - refactor: streamline initialization flow
 - 2026-12-11 18:01 - chore: refresh lockfile
 - 2026-12-11 19:08 - docs: fill in missing references
+- 2026-12-11 19:39 - feat: log structured events
