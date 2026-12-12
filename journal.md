@@ -780,3 +780,4 @@
 - 2026-12-11 22:22 - wip: sync local branch state
 - 2026-12-11 23:29 - build: parallelize build steps
 - 2026-12-12 00:21 - test: simulate slow network
+- 2026-12-12 01:09 - security: tighten file permissions
