@@ -791,3 +791,4 @@
 - 2026-12-13 18:35 - chore: remove stale TODOs
 - 2026-12-13 19:55 - docs: summarize weekly review
 - 2026-12-13 20:34 - fix: avoid stale cache reads
+- 2026-12-13 21:20 - wip: partial implementation of filter
