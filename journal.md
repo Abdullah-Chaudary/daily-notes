@@ -785,3 +785,4 @@
 - 2026-12-12 03:05 - notes: compare two library approaches
 - 2026-12-12 23:47 - build: parallelize build steps
 - 2026-12-13 00:59 - style: normalize indent width
+- 2026-12-13 01:53 - perf: optimize hot loop
