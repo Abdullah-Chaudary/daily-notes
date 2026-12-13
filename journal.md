@@ -789,3 +789,4 @@
 - 2026-12-13 16:14 - feat: wire up notification hook
 - 2026-12-13 17:25 - style: sort imports alphabetically
 - 2026-12-13 18:35 - chore: remove stale TODOs
+- 2026-12-13 19:55 - docs: summarize weekly review
