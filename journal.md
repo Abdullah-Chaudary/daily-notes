@@ -787,3 +787,4 @@
 - 2026-12-13 00:59 - style: normalize indent width
 - 2026-12-13 01:53 - perf: optimize hot loop
 - 2026-12-13 16:14 - feat: wire up notification hook
+- 2026-12-13 17:25 - style: sort imports alphabetically
