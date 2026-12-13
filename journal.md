@@ -790,3 +790,4 @@
 - 2026-12-13 17:25 - style: sort imports alphabetically
 - 2026-12-13 18:35 - chore: remove stale TODOs
 - 2026-12-13 19:55 - docs: summarize weekly review
+- 2026-12-13 20:34 - fix: avoid stale cache reads
