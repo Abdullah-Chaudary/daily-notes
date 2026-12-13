@@ -793,3 +793,4 @@
 - 2026-12-13 20:34 - fix: avoid stale cache reads
 - 2026-12-13 21:20 - wip: partial implementation of filter
 - 2026-12-13 22:23 - fix: escape special chars in output
+- 2026-12-13 23:38 - perf: avoid full array scans
