@@ -796,3 +796,4 @@
 - 2026-12-13 23:38 - perf: avoid full array scans
 - 2026-12-14 00:10 - feat: implement incremental backups
 - 2026-12-14 00:31 - style: convert tabs to spaces
+- 2026-12-14 01:38 - fix: skip empty files during scan
