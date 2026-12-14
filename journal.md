@@ -795,3 +795,4 @@
 - 2026-12-13 22:23 - fix: escape special chars in output
 - 2026-12-13 23:38 - perf: avoid full array scans
 - 2026-12-14 00:10 - feat: implement incremental backups
+- 2026-12-14 00:31 - style: convert tabs to spaces
