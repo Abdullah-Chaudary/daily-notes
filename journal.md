@@ -802,3 +802,4 @@
 - 2026-12-16 10:32 - notes: document API endpoint table
 - 2026-12-16 11:18 - notes: record reading list update
 - 2026-12-16 12:33 - style: unify list punctuation
+- 2026-12-16 13:21 - perf: lazy-load heavy modules
