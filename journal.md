@@ -799,3 +799,4 @@
 - 2026-12-14 01:38 - fix: skip empty files during scan
 - 2026-12-16 04:40 - notes: draft interview cheat sheet
 - 2026-12-16 10:08 - notes: draft interview cheat sheet
+- 2026-12-16 10:32 - notes: document API endpoint table
