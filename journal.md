@@ -797,3 +797,4 @@
 - 2026-12-14 00:10 - feat: implement incremental backups
 - 2026-12-14 00:31 - style: convert tabs to spaces
 - 2026-12-14 01:38 - fix: skip empty files during scan
+- 2026-12-16 04:40 - notes: draft interview cheat sheet
