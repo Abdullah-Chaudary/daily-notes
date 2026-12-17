@@ -803,3 +803,4 @@
 - 2026-12-16 11:18 - notes: record reading list update
 - 2026-12-16 12:33 - style: unify list punctuation
 - 2026-12-16 13:21 - perf: lazy-load heavy modules
+- 2026-12-17 12:31 - test: assert no side effects
