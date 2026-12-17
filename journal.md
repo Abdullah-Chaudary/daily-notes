@@ -805,3 +805,4 @@
 - 2026-12-16 13:21 - perf: lazy-load heavy modules
 - 2026-12-17 12:31 - test: assert no side effects
 - 2026-12-17 13:16 - feat: add dry-run mode
+- 2026-12-17 14:06 - fix: validate date range before parse
