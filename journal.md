@@ -814,3 +814,4 @@
 - 2026-12-18 11:06 - docs: expand architecture overview
 - 2026-12-19 09:13 - style: fix inconsistent quotes
 - 2026-12-19 10:04 - refactor: extract validation into module
+- 2026-12-19 10:41 - test: add unit tests for parser
