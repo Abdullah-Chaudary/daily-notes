@@ -816,3 +816,4 @@
 - 2026-12-19 10:04 - refactor: extract validation into module
 - 2026-12-19 10:41 - test: add unit tests for parser
 - 2026-12-19 11:19 - refactor: separate concerns in loader
+- 2026-12-19 12:04 - security: rotate stored secrets
