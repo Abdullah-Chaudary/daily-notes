@@ -813,3 +813,4 @@
 - 2026-12-18 10:19 - wip: save intermediate progress
 - 2026-12-18 11:06 - docs: expand architecture overview
 - 2026-12-19 09:13 - style: fix inconsistent quotes
+- 2026-12-19 10:04 - refactor: extract validation into module
