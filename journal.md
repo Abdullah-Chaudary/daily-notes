@@ -820,3 +820,4 @@
 - 2026-12-19 12:34 - test: reproduce reported bug
 - 2026-12-19 13:54 - chore: trim oversized diffs
 - 2026-12-20 11:13 - feat: scaffold new module skeleton
+- 2026-12-20 12:01 - fix: correct off-by-one in index loop
