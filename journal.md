@@ -822,3 +822,4 @@
 - 2026-12-20 11:13 - feat: scaffold new module skeleton
 - 2026-12-20 12:01 - fix: correct off-by-one in index loop
 - 2026-12-21 12:38 - refactor: drop dead code
+- 2026-12-21 13:24 - fix: handle unicode filenames
