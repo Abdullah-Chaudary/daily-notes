@@ -829,3 +829,4 @@
 - 2026-12-21 16:09 - notes: document API endpoint table
 - 2026-12-21 16:58 - perf: lazy-load heavy modules
 - 2026-12-21 17:53 - refactor: replace callbacks with promises
+- 2026-12-21 18:53 - refactor: invert condition for clarity
