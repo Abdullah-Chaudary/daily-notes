@@ -830,3 +830,4 @@
 - 2026-12-21 16:58 - perf: lazy-load heavy modules
 - 2026-12-21 17:53 - refactor: replace callbacks with promises
 - 2026-12-21 18:53 - refactor: invert condition for clarity
+- 2026-12-21 19:25 - docs: fill in missing references
