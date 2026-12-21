@@ -824,3 +824,4 @@
 - 2026-12-21 12:38 - refactor: drop dead code
 - 2026-12-21 13:24 - fix: handle unicode filenames
 - 2026-12-21 13:47 - feat: add dry-run mode
+- 2026-12-21 14:28 - feat: expose new utility function
