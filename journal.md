@@ -827,3 +827,4 @@
 - 2026-12-21 14:28 - feat: expose new utility function
 - 2026-12-21 15:11 - feat: add first-pass validation
 - 2026-12-21 16:09 - notes: document API endpoint table
+- 2026-12-21 16:58 - perf: lazy-load heavy modules
