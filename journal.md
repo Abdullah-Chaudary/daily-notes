@@ -833,3 +833,4 @@
 - 2026-12-21 19:25 - docs: fill in missing references
 - 2026-12-22 10:06 - refactor: clean up test fixtures
 - 2026-12-22 11:04 - wip: commit checkpoint before revert
+- 2026-12-22 12:03 - test: mock external service calls
