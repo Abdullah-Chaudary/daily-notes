@@ -844,3 +844,4 @@
 - 2026-12-23 13:52 - docs: update contribution guidelines
 - 2026-12-23 14:33 - style: clean up trailing whitespace
 - 2026-12-23 15:32 - perf: batch DB writes
+- 2026-12-23 16:32 - test: exercise large payloads
