@@ -841,3 +841,4 @@
 - 2026-12-23 12:07 - fix: normalize inconsistent line endings
 - 2026-12-23 12:28 - wip: rough draft of algorithm
 - 2026-12-23 13:21 - feat: implement retry logic
+- 2026-12-23 13:52 - docs: update contribution guidelines
