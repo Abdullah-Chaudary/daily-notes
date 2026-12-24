@@ -846,3 +846,4 @@
 - 2026-12-23 15:32 - perf: batch DB writes
 - 2026-12-23 16:32 - test: exercise large payloads
 - 2026-12-23 17:00 - docs: record debugging session notes
+- 2026-12-24 10:12 - build: add reproducible build script
