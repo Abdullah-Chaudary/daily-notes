@@ -852,3 +852,4 @@
 - 2026-12-26 10:32 - wip: park work in progress
 - 2026-12-26 11:26 - docs: add daily learning notes
 - 2026-12-26 12:45 - notes: plan next sprint backlog
+- 2026-12-26 13:10 - feat: add template rendering
