@@ -854,3 +854,4 @@
 - 2026-12-26 12:45 - notes: plan next sprint backlog
 - 2026-12-26 13:10 - feat: add template rendering
 - 2026-12-26 13:55 - refactor: split large function into parts
+- 2026-12-26 14:44 - notes: document API endpoint table
