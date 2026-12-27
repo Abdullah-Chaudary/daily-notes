@@ -857,3 +857,4 @@
 - 2026-12-26 14:44 - notes: document API endpoint table
 - 2026-12-27 09:40 - test: ensure idempotent runs
 - 2026-12-27 10:34 - style: fix inconsistent quotes
+- 2026-12-27 11:41 - docs: add troubleshooting section
