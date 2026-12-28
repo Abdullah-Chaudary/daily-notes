@@ -864,3 +864,4 @@
 - 2026-12-28 14:46 - chore: rotate log files
 - 2026-12-28 15:49 - feat: add interactive prompt flow
 - 2026-12-28 16:12 - feat: implement session restore
+- 2026-12-28 17:21 - feat: build search filter builder
