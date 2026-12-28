@@ -862,3 +862,4 @@
 - 2026-12-28 13:14 - style: tidy blank lines
 - 2026-12-28 14:22 - chore: archive old notes
 - 2026-12-28 14:46 - chore: rotate log files
+- 2026-12-28 15:49 - feat: add interactive prompt flow
