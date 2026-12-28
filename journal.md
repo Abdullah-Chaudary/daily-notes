@@ -858,3 +858,4 @@
 - 2026-12-27 09:40 - test: ensure idempotent runs
 - 2026-12-27 10:34 - style: fix inconsistent quotes
 - 2026-12-27 11:41 - docs: add troubleshooting section
+- 2026-12-28 12:52 - fix: prevent double submission
