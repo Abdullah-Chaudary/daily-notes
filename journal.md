@@ -868,3 +868,4 @@
 - 2026-12-28 17:41 - test: add regression test for #123
 - 2026-12-28 18:17 - refactor: rename ambiguous variables
 - 2026-12-28 18:53 - feat: log structured events
+- 2026-12-28 19:25 - test: mock external service calls
