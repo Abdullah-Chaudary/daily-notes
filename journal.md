@@ -865,3 +865,4 @@
 - 2026-12-28 15:49 - feat: add interactive prompt flow
 - 2026-12-28 16:12 - feat: implement session restore
 - 2026-12-28 17:21 - feat: build search filter builder
+- 2026-12-28 17:41 - test: add regression test for #123
