@@ -867,3 +867,4 @@
 - 2026-12-28 17:21 - feat: build search filter builder
 - 2026-12-28 17:41 - test: add regression test for #123
 - 2026-12-28 18:17 - refactor: rename ambiguous variables
+- 2026-12-28 18:53 - feat: log structured events
