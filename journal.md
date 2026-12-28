@@ -860,3 +860,4 @@
 - 2026-12-27 11:41 - docs: add troubleshooting section
 - 2026-12-28 12:52 - fix: prevent double submission
 - 2026-12-28 13:14 - style: tidy blank lines
+- 2026-12-28 14:22 - chore: archive old notes
