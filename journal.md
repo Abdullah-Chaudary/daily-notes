@@ -871,3 +871,4 @@
 - 2026-12-28 19:25 - test: mock external service calls
 - 2026-12-29 09:49 - wip: snapshot before refactor
 - 2026-12-29 10:52 - refactor: reduce duplicated logic
+- 2026-12-29 11:51 - notes: compare two library approaches
