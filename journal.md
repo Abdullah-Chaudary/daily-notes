@@ -879,3 +879,4 @@
 - 2026-12-31 13:40 - refactor: streamline initialization flow
 - 2026-12-31 14:26 - wip: save intermediate progress
 - 2026-12-31 14:55 - docs: reorganize topic index
+- 2026-12-31 15:27 - docs: rewrite getting-started guide
