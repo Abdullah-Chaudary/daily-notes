@@ -880,3 +880,4 @@
 - 2026-12-31 14:26 - wip: save intermediate progress
 - 2026-12-31 14:55 - docs: reorganize topic index
 - 2026-12-31 15:27 - docs: rewrite getting-started guide
+- 2026-12-31 16:21 - test: verify boundary conditions
