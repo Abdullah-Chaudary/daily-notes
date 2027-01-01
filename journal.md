@@ -887,3 +887,4 @@
 - 2027-01-01 11:54 - docs: fill in missing references
 - 2027-01-01 13:13 - test: parametrize date tests
 - 2027-01-01 13:57 - chore: update local dev scripts
+- 2027-01-01 15:03 - chore: adopt new lint preset
