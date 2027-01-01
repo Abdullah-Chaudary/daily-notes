@@ -886,3 +886,4 @@
 - 2027-01-01 10:42 - notes: brainstorm feature ideas
 - 2027-01-01 11:54 - docs: fill in missing references
 - 2027-01-01 13:13 - test: parametrize date tests
+- 2027-01-01 13:57 - chore: update local dev scripts
