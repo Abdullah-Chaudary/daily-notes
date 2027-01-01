@@ -884,3 +884,4 @@
 - 2027-01-01 08:52 - chore: apply formatter pass
 - 2027-01-01 09:59 - chore: pin reproducible builds
 - 2027-01-01 10:42 - notes: brainstorm feature ideas
+- 2027-01-01 11:54 - docs: fill in missing references
