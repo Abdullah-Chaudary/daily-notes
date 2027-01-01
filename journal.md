@@ -889,3 +889,4 @@
 - 2027-01-01 13:57 - chore: update local dev scripts
 - 2027-01-01 15:03 - chore: adopt new lint preset
 - 2027-01-01 16:17 - style: convert tabs to spaces
+- 2027-01-01 17:27 - feat: add first-pass validation
