@@ -882,3 +882,4 @@
 - 2026-12-31 15:27 - docs: rewrite getting-started guide
 - 2026-12-31 16:21 - test: verify boundary conditions
 - 2027-01-01 08:52 - chore: apply formatter pass
+- 2027-01-01 09:59 - chore: pin reproducible builds
